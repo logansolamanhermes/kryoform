@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img">
 <rect width="1600" height="520" fill="#FFFFFF"/>
-<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#FF9900">FIG 03.1 — BROADCAST INDEX BAR · ANATOMY</text>
+<defs><pattern id="bpgrid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#0E5A7A" stroke-opacity="0.10" stroke-width="1"/></pattern></defs><rect width="1600" height="520" fill="url(#bpgrid)"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="2" fill="#0E5A7A" font-weight="600">FIG 03.1 — BROADCAST INDEX BAR · ANATOMY</text>
 <line x1="300" y1="130" x2="300" y2="202" stroke="#FF9900" stroke-width="3"/>
 <line x1="1180" y1="130" x2="1180" y2="202" stroke="#FF9900" stroke-width="3"/>
 <line x1="300" y1="166" x2="1180" y2="166" stroke="#091E2C" stroke-width="1"/>
@@ -19,4 +20,5 @@
 <text x="800" y="469" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" letter-spacing="5" fill="#5A626A" text-anchor="middle">| 4,200 M · −8°C · OVERCAST |</text>
 <line x1="120" y1="456" x2="1480" y2="456" stroke="#FF9900" stroke-width="3"/>
 <text x="64" y="512" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#FF9900" text-anchor="start" font-weight="400">WRONG — INTRUSIVE TICK-MARK INSIDE THE BAR</text>
+<rect x="16" y="16" width="1568" height="488" fill="none" stroke="#6F8FA3" stroke-width="1" stroke-dasharray="6 4"/><text x="34" y="44" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" fill="#FF9900" font-weight="600">+</text><text x="1554" y="44" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" fill="#FF9900" font-weight="600">+</text><text x="34" y="490" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" fill="#FF9900" font-weight="600">+</text><text x="1554" y="490" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" fill="#FF9900" font-weight="600">+</text>
 </svg>

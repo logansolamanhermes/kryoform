@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img">
 <rect width="1600" height="1100" fill="#FFFFFF"/>
-<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#FF9900">FIG 08.1 — APPAREL &amp; LABELING · EXPLODED VIEW</text>
+<defs><pattern id="bpgrid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#0E5A7A" stroke-opacity="0.10" stroke-width="1"/></pattern></defs><rect width="1600" height="1100" fill="url(#bpgrid)"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="2" fill="#0E5A7A" font-weight="600">FIG 08.1 — APPAREL &amp; LABELING · EXPLODED VIEW</text>
 <path d="M650 120 L760 120 L800 90 L840 120 L950 120 L1040 190 L990 260 L950 240 L950 420 L650 420 L650 240 L610 260 L560 190 Z" fill="none" stroke="#091E2C" stroke-width="2"/>
 <text x="800" y="470" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#5A626A" text-anchor="middle" font-weight="400">GARMENT — KRYOFORM SHELL</text>
 <line x1="700" y1="180" x2="420" y2="540" stroke="#091E2C" stroke-width="1" stroke-dasharray="4 4"/>
@@ -28,4 +29,5 @@
 <text x="64" y="940" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#5A626A" text-anchor="start" font-weight="400">STITCH: 12 PER INCH · FLATLOCK AT SEAMS · BARTACK INDICATED BY HAIRLINES</text>
 <text x="64" y="970" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#5A626A" text-anchor="start" font-weight="400">QUALITY GATE: LABEL CENTRED ±1 MM · HEM PORTAL STRAIGHT, NOT SKEWED · NO THREAD TAIL</text>
 <text x="64" y="1040" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#5A626A" text-anchor="start" font-weight="400">CARE: WASH COLD · LINE DRY · NO SOFTENER</text>
+<rect x="16" y="16" width="1568" height="1068" fill="none" stroke="#6F8FA3" stroke-width="1" stroke-dasharray="6 4"/><text x="34" y="44" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" fill="#FF9900" font-weight="600">+</text><text x="1554" y="44" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" fill="#FF9900" font-weight="600">+</text><text x="34" y="1070" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" fill="#FF9900" font-weight="600">+</text><text x="1554" y="1070" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" fill="#FF9900" font-weight="600">+</text>
 </svg>
